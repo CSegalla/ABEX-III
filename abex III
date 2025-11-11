@@ -1,0 +1,405 @@
+# 🍖 NoPonto – Churrascaria & Boutique de Carnes
+
+O **NoPonto** é um projeto acadêmico que simula o desenvolvimento de um **aplicativo mobile** para uma **churrascaria e boutique de carnes premium**.  
+
+O app integra a experiência **física e digital**, oferecendo ao cliente:  
+- Conveniência no pedido e pagamento  
+- Sofisticação e experiência premium  
+- Experiência gastronômica personalizada  
+
+O objetivo é **digitalizar e otimizar o atendimento**, integrando funcionalidades como pedidos por mesa, reservas, fidelidade, personalização de carnes e acompanhamentos, além de dashboards para gerentes e notificações para clientes e garçons.
+
+
+
+
+# 📌 Funcionalidades
+
+- 📋 **Catálogo de carnes** (cruas e assadas) com descrições detalhadas.  
+- 🛒 **Loja virtual** para pedidos de carnes, acompanhamentos, bebidas e acessórios.  
+- ⏰ **Agendamento de retirada** de carnes assadas, com escolha do ponto e horário.  
+- 🍽️ **Reservas de mesas** no espaço físico da churrascaria.  
+- 🎥 **Receitas e vídeos educativos** sobre preparo de carnes e acompanhamentos.  
+- 🎁 **Programa de fidelidade**, com pontos acumulados e troca por brindes.  
+- 🔔 **Notificações inteligentes** sobre promoções, status do pedido e sugestões.  
+- 🌎 **Multiplataforma**: disponível em português, inglês e espanhol.  
+
+
+
+
+# 🎯 Objetivos do Projeto
+
+- Ser referência em **cortes premium** e atendimento personalizado.  
+- Unir **experiência física e digital** em um único ecossistema.  
+- Garantir **gestão eficiente** de estoque, pedidos e pagamentos.  
+- Oferecer um **app rápido, seguro e intuitivo**, sem perder a identidade premium.  
+
+
+
+# 🔍 Problema Central
+
+Muitas churrascarias e lojas de carnes enfrentam dificuldades em oferecer uma **experiência completa, rápida e personalizada** para seus clientes.  
+
+## Principais Desafios
+
+- **Falta de integração entre atendimento físico e digital**  
+  - Clientes precisam ligar ou ir até o local para fazer pedidos ou reservas.  
+  - Garçons e gerentes têm dificuldade em gerenciar pedidos, estoque e reservas de forma sincronizada.  
+
+- **Processos manuais e pouco organizados**  
+  - Pedidos, agendamentos e pagamentos são feitos de forma fragmentada.  
+  - O controle de ponto da carne, quantidade de cortes e tempo de preparo nem sempre é preciso.  
+
+- **Experiência limitada para clientes e assadores**  
+  - Clientes não têm informações claras sobre cortes, pontos da carne e combinações ideais.  
+  - Não há histórico de pedidos, programa de fidelidade ou notificações em tempo real.  
+
+# 💡 Solução Proposta pelo App NoPonto
+
+O **app NoPonto** foi desenvolvido para resolver os problemas identificados, oferecendo:
+
+- **Catálogo digital completo** com carnes, acompanhamentos, bebidas e utensílios.  
+- **Pedidos online com personalização**: ponto da carne, quantidade, horários de retirada.  
+- **Agendamento de retirada e reservas de mesa** totalmente integrado.  
+- **Pagamentos online e offline** simplificados.  
+- **Notificações inteligentes** para status do pedido, promoções e fidelidade.  
+- **Histórico de pedidos e programa de pontos** para clientes frequentes.  
+- **Gestão eficiente para a churrascaria**, sincronizando cozinha, salão e estoque.  
+
+Em resumo, o problema central é a **ineficiência e falta de integração nos processos de pedidos, reservas e atendimento ao cliente**, e o app NoPonto soluciona isso oferecendo uma **plataforma digital integrada, prática e personalizada**.
+
+
+
+
+# 🏗️ Arquitetura do Projeto
+
+- **Frontend:** React Native ou Flutter (a definir)  
+- **Backend:** API REST (Node.js + Express)  
+- **Banco de Dados:** PostgreSQL / MySQL  
+- **Autenticação:** JWT (JSON Web Token)  
+- **Pagamentos:** Integração com PIX, Cartão de Crédito/Débito e opção Dinheiro  
+
+
+
+
+# 📱 Fluxo do Usuário
+
+1. **Tela inicial:** visualiza promoções e destaques.  
+2. **Catálogo:** escolhe cortes de carnes, acompanhamentos e bebidas.  
+3. **Carrinho:** define ponto da carne, quantidade e horário de retirada.  
+4. **Pagamento:** escolhe entre PIX, cartão ou dinheiro na retirada.  
+5. **Confirmação:** recebe status e notificações sobre o pedido.  
+6. **Extras:** acessa vídeos, receitas, programa de fidelidade e reservas.  
+
+
+
+
+# 👥 Personas
+
+| Persona | Idade | Profissão | Objetivos | Dores | Frase |
+|---------|-------|-----------|-----------|-------|-------|
+| **Lucas – Jovem Entusiasta do Churrasco** | 22 anos | Estudante universitário | Preparar seu primeiro churrasco, comprar cortes prontos, aprender receitas. | Não sabe qual corte escolher, medo de errar o ponto, pouco tempo para pesquisar. | “Quero impressionar meus amigos com um churrasco bem feito, mas não sei nem por onde começar.” |
+| **Carlos – Pai de Família Churrasqueiro de Domingo** | 43 anos | Analista de TI | Churrasco prático aos domingos, agendar retirada de carne, comprar acompanhamentos e bebidas em um só pedido. | Quantidade de carne incerta, falta de praticidade, não quer bagunça. | “Quero aproveitar o domingo com minha família sem ter dor de cabeça para preparar o churrasco.” |
+| **Seu João – Assador Experiente** | 62 anos | Comerciante aposentado | Comprar carnes premium, compartilhar e aprender receitas, usar programa de pontos. | Prefere contato pessoal, dificuldade com apps modernos, quer garantia de qualidade e procedência. | “Sou churrasqueiro de raiz, mas gosto de conhecer cortes novos e quero sempre oferecer o melhor no meu assado.” |
+
+
+
+
+
+# 📊 Casos de Uso Principais
+
+| Caso de Uso | Descrição |
+|-------------|-----------|
+| **Criar conta e login** | Criar conta no app ou acessar como visitante. |
+| **Visualizar catálogo** | Consultar carnes, promoções e receitas disponíveis. |
+| **Realizar pedidos** | Solicitar carnes cruas ou assadas com personalização. |
+| **Agendar retirada** | Definir horário e ponto da carne para retirada. |
+| **Efetuar pagamento** | Realizar pagamento integrado ao app (PIX, cartão ou dinheiro). |
+| **Receber status e notificações** | Acompanhar o pedido em tempo real e receber alertas de promoções e fidelidade. |
+| **Acumular pontos** | Participar do programa de fidelidade e trocar pontos por brindes. |
+| **Reservar mesa** | Reservar mesas no espaço físico da churrascaria. |
+
+
+# 🛠️ Tecnologias Utilizadas
+
+- **Frontend:** React Native  
+- **Backend:** Node.js + Express  
+- **Banco de Dados:** PostgreSQL  
+- **Autenticação:** JWT + bcrypt  
+- **Hospedagem:** Render / Railway / Vercel  
+- **Versionamento:** Git + GitHub  
+
+
+
+📝 Atribuição de Pontuações (Impacto, Viabilidade e Inovação)
+Durante a fase de ideação, as ideias foram avaliadas pelos critérios: Impacto, Viabilidade e Inovação (1 a 5).
+
+| Ideia / Funcionalidade                                             | Impacto | Viabilidade | Inovação | **Total** | **Justificativa**                                               |
+| ------------------------------------------------------------------ | :-----: | :---------: | :------: | :-------: | --------------------------------------------------------------- |
+| Sistema digital de pedidos por mesa                                |    5    |      5      |     3    |   **13**  | Facilita o atendimento, reduz erros e é simples de implementar. |
+| Dashboard de controle de estoque e vendas                          |    5    |      4      |     3    |   **12**  | Alta utilidade para o gerente, exige integração mas é viável.   |
+| Recomendação automática de pratos conforme preferências do cliente |    4    |      3      |     5    |   **12**  | Diferencial inovador e personalizado, mas mais complexo.        |
+| Programa de fidelidade com pontuação de clientes                   |    4    |      4      |     4    |   **12**  | Fideliza clientes e agrega valor competitivo.                   |
+| Controle de acesso por perfil (cliente, garçom, gerente)           |    5    |      5      |     2    |   **12**  | Essencial para segurança e organização do sistema.              |
+| Sistema de notificação de pedidos prontos para o garçom            |    4    |      5      |     3    |   **12**  | Aumenta a eficiência do atendimento, fácil de implementar.      |
+| Relatórios automáticos de vendas e desempenho                      |    5    |      4      |     3    |   **12**  | Gera insights para o gestor e auxilia na tomada de decisão.     |
+| Pedido por QR Code na mesa (sem intervenção do garçom)             |    4    |      3      |     5    |   **12**  | Solução moderna e autônoma, mas requer infraestrutura digital.  |
+| Controle de fornecedores e entregas                                |    4    |      4      |     3    |   **11**  | Importante para reposição de estoque, viável tecnicamente.      |
+| Chat interno entre garçom e cozinha                                |    3    |      4      |     4    |   **11**  | Melhora a comunicação interna e reduz falhas no fluxo.          |
+
+
+
+
+| #  | Ideia para Prototipação                                       |
+|----|---------------------------------------------------------------|
+| 1  | Sistema digital de pedidos por mesa (clientes e garçons)     |
+| 2  | Dashboard de controle de vendas e estoque (gerente)          |
+| 3  | Notificações push para clientes e garçons                    |
+| 4  | Login por perfil (cliente, garçom, gerente)                  |
+| 5  | Agendamento de retirada de pedidos                           |
+| 6  | Histórico de pedidos e fidelidade                             |
+| 7  | Personalização de carnes e acompanhamentos                   |
+| 8  | Reserva de mesas com seleção de ambiente                     |
+| 9  | Recomendações automáticas de pratos e combos                 |
+| 10 | Compartilhamento de receitas e vídeos culinários             |
+
+
+
+
+# 🗂️ Histórias de Usuário – Agrupadas por Tema
+
+| Tema | Histórias de Usuário |
+|------|--------------------|
+| **A. Pedidos Online e Atendimento** | - Adicionar carnes cruas ao carrinho online.<br>- Reservar mesa pelo app.<br>- Visualizar histórico de compras.<br>- Registrar pedidos presenciais.<br>- Receber notificações de promoções e pedidos prontos.<br>- Agendar horário de retirada de carnes assadas.<br>- Receber sugestões de acompanhamentos e molhos.<br>- Visualizar receitas e dicas de preparo.<br>- Acompanhar status do pedido em tempo real.<br>- Criar listas de compras recorrentes. |
+| **B. Fidelização e Experiência do Cliente** | - Acumular pontos a cada compra.<br>- Personalizar cortes e molhos.<br>- Receber notificações de promoções e novidades.<br>- Salvar itens favoritos.<br>- Receber recomendações de produtos premium.<br>- Alertas de promoções de itens favoritos.<br>- Sugestões de combos completos.<br>- Sugestões de utensílios para churrasco.<br>- Dicas de armazenamento e conservação.<br>- Recomendações de novos cortes premium. |
+| **C. Estoque e Produtos** | - Alertas de estoque baixo.<br>- Controle do tempo de preparo das carnes.<br>- Controle de produtos sazonais.<br>- Limite de estoque mínimo.<br>- Controle de validade e rastreabilidade.<br>- Monitoramento de desperdício.<br>- Controle de acesso interno.<br>- Relatórios comparativos de vendas.<br>- Relatórios de fidelização.<br>- Monitoramento de consumo por mesa e cliente. |
+| **D. Mesas e Churrascaria** | - Disponibilidade de mesas em tempo real.<br>- Monitoramento do tempo de permanência.<br>- Controle de tempo e quantidade de carnes assadas.<br>- Monitoramento de performance de funcionários.<br>- Ajuste de reservas de estacionamento.<br>- Promoções relâmpago.<br>- Avaliações e comentários de clientes.<br>- Visualização de fotos e descrições detalhadas. |
+| **E. Pagamentos e Integração** | - Pagamento online e presencial.<br>- Integração com apps de delivery.<br>- Integração de sistemas internos (pedidos, estoque, pagamentos).<br>- Criação de campanhas de marketing segmentadas.<br>- Controle de acesso financeiro.<br>- Promoções limitadas ou temporais.<br>- Relatórios de performance e vendas.<br>- Assinaturas de carnes periódicas.<br>- Promoções personalizadas para clientes fidelizados.<br>- Monitoramento de estoque promocional.<br>- Sugestões de combos e produtos relacionados.<br>- Registro de incidentes para análise. |
+
+
+
+# 🥩 Cenário de Uso – Cliente realiza pedido pelo sistema
+
+- **Nome:** Realizar pedido de refeição  
+- **Ator principal:** Cliente  
+- **Objetivo:** Permitir que o cliente faça um pedido de forma rápida e intuitiva.  
+- **Contexto:** O cliente está na mesa da churrascaria e utiliza o tablet disponível ou aplicativo móvel para registrar seu pedido.  
+
+## Fluxo Principal
+1. O cliente acessa o menu digital do sistema NoPonto.  
+2. Visualiza o cardápio completo com fotos e descrições.  
+3. Seleciona os itens desejados (pratos, bebidas e acompanhamentos).  
+4. Confirma o pedido e escolhe a forma de pagamento.  
+5. O sistema registra o pedido e envia automaticamente para a cozinha.  
+6. O cliente recebe uma notificação visual informando que o pedido foi recebido e está em preparo.  
+
+## Fluxo Alternativo / Exceções
+- Se um item estiver indisponível, o sistema exibe uma mensagem e sugere alternativas similares.  
+- Caso o cliente queira editar o pedido antes de confirmar, o sistema permite modificar ou excluir itens.  
+
+## Resultado Esperado
+O pedido é processado com sucesso e o cliente recebe atualização em tempo real do status do preparo.  
+
+---
+
+# 👨‍🍳 Cenário de Uso – Garçom gerencia pedidos das mesas
+
+- **Nome:** Registrar e acompanhar pedidos de mesa  
+- **Ator principal:** Garçom  
+- **Objetivo:** Facilitar o controle e atualização dos pedidos das mesas.  
+- **Contexto:** O garçom usa um dispositivo móvel conectado ao sistema da churrascaria para registrar e acompanhar pedidos.  
+
+## Fluxo Principal
+1. O garçom acessa o sistema e seleciona a mesa que deseja atender.  
+2. Registra o pedido informado pelos clientes da mesa.  
+3. Confirma o pedido e o envia para a cozinha.  
+4. O sistema atualiza o status do pedido (em preparo, pronto, entregue).  
+5. O garçom visualiza o status e realiza a entrega dos pratos quando prontos.  
+6. Após a refeição, o garçom solicita a geração da conta e finaliza o atendimento.  
+
+## Fluxo Alternativo / Exceções
+- Se o sistema detectar atraso na cozinha, o garçom recebe uma notificação automática.  
+- Caso haja troca de mesa ou adição de novos itens, o garçom pode atualizar o pedido antes do fechamento.  
+
+## Resultado Esperado
+Os pedidos são controlados de forma eficiente, reduzindo erros e agilizando o atendimento ao cliente.  
+
+
+
+
+
+| AEIOU       | Observações                                                                                     |
+|------------|-------------------------------------------------------------------------------------------------|
+| 📝 Local   | Açougue e Churrascaria NoPonto – Bairro Efapi                                                  |
+| 📅 Data    | 05/08/2025                                                                                     |
+| ⏰ Horário  | 11h30 – 13h00                                                                                 |
+| 👀 Observadores | Grupo X – Projeto Empreendedorismo                                                          |
+| 🏃 Atividades | Escolha de carnes cruas ou assadas, exploração da boutique, escolha de acompanhamentos, pagamento no caixa, degustação de cerveja |
+| 🌳 Ambiente | Boutique integrada ao açougue, expositores elegantes, prateleiras de produtos, iluminação adequada, áreas separadas, apelo sensorial |
+| 🤝 Interações | Atendimento personalizado, vendas cruzadas, recomendações de produtos, clientes conversam entre si |
+| 🛠 Objetos  | Vitrine refrigerada, prateleiras de grelhas e espetos, facas profissionais, embalagens de farofas, molhos, cervejas, equipamentos de preparo |
+| 👥 Usuários | Adultos de 25 a 60 anos, aficionados por churrasco, interessados em kits de churrasco e degustação de cervejas |
+
+
+
+
+# Mapa de Stakeholders
+
+## Tipos de Stakeholders e Seus Papéis
+
+| Categoria         | Descrição |
+|------------------|-----------|
+| **Cliente**       | População local que compra carnes cruas, assadas, bebidas e produtos da boutique de churrasco (grelhas, espetos, facas, molhos). |
+| **Usuário**       | Clientes que consomem produtos e serviços presencialmente, incluindo carnes, bebidas, utensílios para churrasco e acompanhamentos. |
+| **Ambiente Interno** | Proprietário do açougue, funcionários do balcão, churrasqueiros, caixa, equipe de limpeza e vendedores da boutique de utensílios. |
+| **Ambiente Externo** | Fornecedor de carnes Arvoredo, Cooperativa Alfa (patrocinador), empresas de bebidas como AmBev (cervejas e refrigerantes), marcas de temperos e farofas Loguapo, marcas de grelhas e espetos (Mor, Tramontina, Soberano Grill), comunidade local, vigilância sanitária. |
+| **Macroambiente** | Legislação sanitária e de alimentos, cultura local de consumo de carnes e churrasco, tendências de alimentação prática, clima da região, políticas públicas para microempresas. |
+
+
+
+
+
+# Insights Principais por Perfil de Usuário – Projeto NoPonto
+
+| Perfil         | Principais Dores e Necessidades                                                                 | Oportunidades Identificadas                                                                 |
+|----------------|------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| 🧍‍♂️ Cliente    | - Espera agilidade no atendimento.<br>- Quer acompanhar o status do pedido.<br>- Deseja opções personalizadas de pratos e bebidas. | - Criar sistema digital de pedidos com atualização em tempo real.<br>- Adicionar sugestões de pratos com base nas preferências. |
+| 👨‍🍳 Garçom     | - Dificuldade em gerenciar vários pedidos ao mesmo tempo.<br>- Falta comunicação eficiente com a cozinha.<br>- Processos de fechamento de conta são lentos. | - Centralizar pedidos por mesa no sistema.<br>- Implementar alertas automáticos de pedido pronto.<br>- Automatizar cálculo e fechamento de contas. |
+| 🧾 Gerente      | - Falta de controle centralizado sobre vendas e estoque.<br>- Dificuldade em visualizar desempenho da equipe.<br>- Processos de reposição de produtos são manuais. | - Criar dashboard com relatórios automáticos.<br>- Sistema de notificação de estoque baixo.<br>- Monitorar desempenho e fluxo de vendas. |
+| 🚚 Fornecedor   | - Comunicação pouco clara sobre pedidos de reposição.<br>- Falta de previsibilidade nas entregas. | - Módulo para controle de entregas e confirmação.<br>- Integração com o estoque para reposição automática. |
+
+## Síntese Geral
+
+- A eficiência operacional é um ponto crítico para garçons e gerente.  
+- A experiência do cliente depende de agilidade, transparência e personalização.  
+- Há espaço para automação e integração entre setores (cozinha, salão e estoque).  
+
+
+
+Essas descobertas orientaram a criação dos requisitos funcionais e as prioridades da ideação no sistema NoPonto.
+# 📋 Requisitos Funcionais (RF)
+
+| RF   | Descrição |
+|------|-----------|
+| **RF01** | Criar conta com nome, e-mail, telefone e senha. |
+| **RF02** | Login/logout. |
+| **RF03** | Navegação como visitante (restrições). |
+| **RF04** | Exibir catálogo de carnes cruas por categoria. |
+| **RF05** | Exibir catálogo de carnes assadas, bebidas e acompanhamentos. |
+| **RF06** | Visualizar descrição, preço e sugestões de acompanhamentos. |
+| **RF07** | Adicionar produtos ao carrinho. |
+| **RF08** | Personalizar carnes assadas. |
+| **RF09** | Agendar horário de retirada. |
+| **RF10** | Selecionar forma de pagamento. |
+| **RF11** | Confirmar pedido e gerar comprovante digital. |
+| **RF12** | Exibir status do pedido. |
+| **RF13** | Realizar reservas de mesas. |
+| **RF14** | Selecionar ambiente (interno/externo). |
+| **RF15** | Enviar confirmação de reserva. |
+| **RF16** | Disponibilizar receitas e vídeos educativos. |
+| **RF17** | Salvar vídeos em favoritos. |
+| **RF18** | Compartilhar vídeos externamente. |
+| **RF19** | Acumular pontos de fidelidade automaticamente. |
+| **RF20** | Trocar pontos por brindes. |
+| **RF21** | Histórico de pedidos do cliente. |
+| **RF22** | Repetir pedidos anteriores. |
+| **RF23** | Cadastrar preferências no perfil. |
+| **RF24** | Enviar notificações sobre pedido, reserva, promoções e novidades. |
+
+
+
+
+
+# 📋 Requisitos Não Funcionais (RNF)
+
+| RNF   | Descrição |
+|-------|-----------|
+| **RNF01** | App multiplataforma (Android e iOS). |
+| **RNF02** | Tempo de resposta < 3s. |
+| **RNF03** | Experiência fluida e intuitiva, mantendo aspecto premium. |
+| **RNF04** | Criptografia para dados sensíveis. |
+| **RNF05** | Suporte a pagamentos seguros (Pix, cartão, etc.). |
+| **RNF06** | Notificações push. |
+| **RNF07** | Disponibilidade 99%, exceto manutenções. |
+| **RNF08** | Idioma padrão português, suporte a inglês e espanhol. |
+| **RNF09** | Sistema escalável. |
+| **RNF10** | Arquitetura modular para manutenção e evolução. |
+
+
+
+
+# 📝 Regras de Negócio
+
+| Nº  | Regra de Negócio |
+|-----|-----------------|
+| 1   | Gestão de estoque, controle de produtos, alertas de reposição e validade. |
+| 2   | Pedidos online e presencial integrados. |
+| 3   | Agendamento de delivery interno e personalização de pedidos. |
+| 4   | Gestão de mesas, fechamento de contas e controle de capacidade. |
+| 5   | Pagamentos online e presenciais, promoções e fidelidade. |
+| 6   | Relatórios de vendas, performance de funcionários e histórico de clientes. |
+| 7   | Segurança de dados, controle de acesso, higiene e normas sanitárias. |
+| 8   | Integração com redes sociais e aplicativos de delivery. |
+
+
+
+💡 Priorização de Requisitos Funcionais e Não Funcionais
+| Código | Descrição                                                                           | Prioridade |
+| :----: | ----------------------------------------------------------------------------------- | :--------: |
+|  RF01  | Permitir que usuários criem conta com nome, e-mail, telefone e senha.               |   🔴 Alta  |
+|  RF02  | Permitir login/logout.                                                              |   🔴 Alta  |
+|  RF03  | Permitir navegação como visitante, restringindo funções de compra e reserva.        |  🟠 Média  |
+|  RF04  | Exibir catálogo de carnes cruas por categoria.                                      |   🔴 Alta  |
+|  RF05  | Exibir catálogo de carnes assadas, bebidas, molhos e acompanhamentos.               |   🔴 Alta  |
+|  RF06  | Permitir visualizar descrição, preço e sugestões de acompanhamentos para cada item. |   🔴 Alta  |
+|  RF07  | Permitir adicionar produtos ao carrinho.                                            |   🔴 Alta  |
+|  RF08  | Permitir personalizar carnes assadas (corte, ponto, acompanhamentos, bebidas).      |  🟠 Média  |
+|  RF09  | Permitir agendar horário de retirada do pedido.                                     |  🟠 Média  |
+|  RF10  | Permitir selecionar forma de pagamento (Pix, cartão, dinheiro).                     |   🔴 Alta  |
+|  RF11  | Confirmar pedido e gerar comprovante digital com número de acompanhamento.          |   🔴 Alta  |
+|  RF12  | Exibir status do pedido (em preparo, pronto, retirado).                             |   🔴 Alta  |
+|  RF13  | Permitir realizar reservas de mesas (data, hora, número de pessoas).                |  🟠 Média  |
+|  RF14  | Permitir selecionar ambiente (interno/externo), se disponível.                      |  🟢 Baixa  |
+|  RF15  | Enviar confirmação de reserva ao usuário.                                           |  🟠 Média  |
+|  RF16  | Disponibilizar receitas e vídeos sobre preparo das carnes e acompanhamentos.        |  🟢 Baixa  |
+|  RF17  | Permitir salvar vídeos em favoritos.                                                |  🟢 Baixa  |
+|  RF18  | Permitir compartilhar vídeos externamente.                                          |  🟢 Baixa  |
+|  RF19  | Acumular pontos de fidelidade automaticamente em compras.                           |  🟠 Média  |
+|  RF20  | Permitir trocar pontos por brindes (ex: pão de alho, molhos).                       |  🟢 Baixa  |
+|  RF21  | Disponibilizar histórico de pedidos do cliente.                                     |  🟠 Média  |
+|  RF22  | Permitir repetir pedidos anteriores a partir do histórico.                          |  🟠 Média  |
+|  RF23  | Permitir ao cliente cadastrar preferências em seu perfil.                           |  🟠 Média  |
+|  RF24  | Enviar notificações push sobre pedido, reserva, promoções e novidades.              |   🔴 Alta  |
+
+
+| Código | Descrição                                                                      | Prioridade |
+| :----: | ------------------------------------------------------------------------------ | :--------: |
+|  RNF01 | O app deve ser multiplataforma (Android e iOS).                                |   🔴 Alta  |
+|  RNF02 | O tempo de resposta das telas deve ser inferior a 3 segundos.                  |   🔴 Alta  |
+|  RNF03 | Experiência de navegação fluida e intuitiva, mantendo aspecto premium.         |   🔴 Alta  |
+|  RNF04 | Uso de criptografia para proteger dados sensíveis.                             |   🔴 Alta  |
+|  RNF05 | Suporte a pagamentos via integração com gateways seguros (Pix, cartão, etc.).  |   🔴 Alta  |
+|  RNF06 | Permitir notificações push.                                                    |   🔴 Alta  |
+|  RNF07 | Sistema disponível 99% do tempo, exceto manutenções programadas.               |   🔴 Alta  |
+|  RNF08 | Idioma padrão português, suporte adicional a inglês e espanhol.                |  🟠 Média  |
+|  RNF09 | Sistema escalável, permitindo inclusão de novas funcionalidades como delivery. |  🟠 Média  |
+|  RNF10 | Arquitetura modular para facilitar manutenção e evolução.                      |  🟠 Média  |
+
+
+DIAGRAMA DE CLASSES:
+
+<img width="2385" height="1799" alt="diagrama de classes noponto" src="https://github.com/user-attachments/assets/abfaba4d-24b5-4506-b471-0ec74047088f" />
+
+
+DIAGRAMA DE CASOS DE USO:
+
+<img width="470" height="1362" alt="image" src="https://github.com/user-attachments/assets/72e4a317-a499-4410-9c30-cc9db54f37ab" />
+
+PROTÓTIPO SITE.
+
+<img width="1336" height="596" alt="NoPonto1" src="https://github.com/user-attachments/assets/d4aca7b7-60b2-4d63-a0b4-03a1d181c5ca" />
+
+<img width="1332" height="539" alt="NoPonto2" src="https://github.com/user-attachments/assets/867a6968-f05f-4480-9fdc-334b666b034b" />
+
+PROTÓTIPO SITE: 
+
+URL: https://lovable.dev/projects/f5010ace-24bb-42b8-86c6-9a21af2f17aa
